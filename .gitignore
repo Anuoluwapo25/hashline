@@ -1,0 +1,10 @@
+out/
+cache/
+broadcast/
+node_modules/
+.env
+.env.*
+!.env.example
+# demo state holds generated private keys — never commit
+deployments/state.*.json
+deployments/31337.json

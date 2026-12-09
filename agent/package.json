@@ -1,0 +1,25 @@
+{
+  "name": "hashline-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "tsx src/setup.ts",
+    "merchant": "tsx src/merchant.ts",
+    "agent": "tsx src/agent.ts",
+    "repay": "tsx src/tab.ts repay",
+    "default": "tsx src/tab.ts default",
+    "canary": "tsx src/canary.ts",
+    "status": "tsx src/status.ts",
+    "test:lamport": "tsx src/lamport.check.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
