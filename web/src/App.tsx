@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { configured } from "./chain";
 import { LamportViz } from "./LamportViz";
 import { Ledger } from "./Ledger";
-import { QDaySim } from "./QDaySim";
+import { Hero } from "./Hero";
 
 export default function App() {
   return (
@@ -81,34 +81,6 @@ function BlockHead({ kicker, title, body }: { kicker: string; title: string; bod
 }
 
 /* ───────── sections ───────── */
-
-function Hero() {
-  return (
-    <section className="hero" id="top">
-      <div className="fade-in">
-        <span className="pill">
-          <span className="dot ok" /> Built on the QDay post-quantum testnet
-        </span>
-        <h1>
-          Credit for AI agents.
-          <br />
-          <span className="honey">Priced for Q-Day.</span>
-        </h1>
-        <p className="hero-sub">
-          Agents buy from merchants on a tab and pay later in tUSD8. How much they can borrow depends on their repayment record and on how
-          well their keys would hold up against a quantum computer.
-        </p>
-        <div className="hero-ctas">
-          <a className="btn-primary lg" href="#ledger">Open the live ledger</a>
-          <a className="text-link" href="#how">How it works →</a>
-        </div>
-      </div>
-      <div className="hero-side">
-        <QDaySim />
-      </div>
-    </section>
-  );
-}
 
 function Problem() {
   const items = [
