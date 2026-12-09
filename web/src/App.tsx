@@ -39,16 +39,9 @@ export default function App() {
 /* ───────── chrome ───────── */
 
 function Logo() {
-  // a 3×3 "hash" of key pairs: the brand mark is a tiny Lamport grid
-  const cells = [1, 0, 1, 0, 1, 1, 1, 0, 0];
   return (
     <a href="#top" className="logo" aria-label="Hashline home">
-      <span className="logo-mark" aria-hidden>
-        {cells.map((c, i) => (
-          <i key={i} className={c ? "on" : ""} />
-        ))}
-      </span>
-      <span className="logo-word">Hashline</span>
+      <img src="/hashline-logo.svg" alt="Hashline" />
     </a>
   );
 }

@@ -95,7 +95,9 @@ h3 { font-size: 15px; font-weight: 600; margin: 0 0 6px; }
 .nav-links a:not(.btn-ghost):hover { color: var(--honey-6); }
 @media (max-width: 760px) { .nav-links a:not(.btn-ghost) { display: none; } }
 
-.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+.logo { display: inline-flex; align-items: center; text-decoration: none; }
+.logo img { height: 30px; width: auto; display: block; }
+.footer .logo img { height: 24px; }
 .logo-mark { display: grid; grid-template-columns: repeat(3, 6px); gap: 2px; }
 .logo-mark i { width: 6px; height: 6px; border-radius: 1.5px; background: var(--honey-2); }
 .logo-mark i.on { background: var(--ink); }
