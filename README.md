@@ -115,6 +115,7 @@ test/
   Hashline.t.sol               26 tests: Lamport (incl. fuzz + TS cross-check), limits, vouchers, default, Q-Day
   LamportSigner.sol            Solidity reference signer
 script/Deploy.s.sol            deploys everything, writes deployments/<chainId>.json
+web/                           React + viem dashboard (deployed on Vercel)
 agent/src/
   lamport.ts                   TS Lamport signer/verifier, byte-identical to Solidity
   merchant.ts                  pay-per-call API: 402, voucher checks, batching, PQ relay
@@ -170,6 +171,13 @@ npm run default -- B                 # after term + grace: B frozen network-wide
 **Local run with no testnet:** `anvil`, then use anvil key #0 as `PRIVATE_KEY` and key #9 as the canary. Leave `TUSD8_ADDRESS` empty and a mock token is deployed.
 
 ---
+
+### 5. Dashboard
+Live at **https://hashline-five.vercel.app**. It reads everything straight from the chain: Quantum Canary status, credit limit per agent, quantum posture, burned Lamport keys, and a live activity feed with explorer links. With a connected wallet, an agent's owner can repay tabs or revoke the session key, and anyone can mark an overdue tab as defaulted.
+```bash
+cd web && cp .env.example .env   # fill VITE_* from deployments/<chainId>.json
+npm install && npm run dev
+```
 
 ## Environment variables
 
